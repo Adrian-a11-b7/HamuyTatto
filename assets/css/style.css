@@ -1,0 +1,356 @@
+/* ===== ESTILOS GENERALES ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #000000 0%, #071217 100%);
+  color: #e6fbff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: linear-gradient(90deg, #071217 0%, #081a20 100%) !important;
+  border-bottom: 3px solid #00cfe8;
+  box-shadow: 0 2px 18px rgba(0, 207, 232, 0.08);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #00f0ff !important;
+  text-shadow: 0 0 12px rgba(0,240,255,0.08);
+}
+
+.nav-link {
+  color: #e0e0e0 !important;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #00f0ff !important;
+  text-shadow: 0 0 10px rgba(0,207,232,0.6);
+}
+
+/* ===== BOTONES ===== */
+.btn-danger {
+  background: linear-gradient(90deg, #00cfe8, #00b7d6);
+  border: none;
+  color: #00131a;
+  font-weight: 700;
+  transition: all 0.24s ease;
+  box-shadow: 0 6px 28px rgba(0,207,232,0.12);
+}
+
+.btn-danger:hover {
+  background: linear-gradient(90deg, #00f0ff, #00a8d0);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0,207,232,0.18);
+}
+
+.btn-outline-danger {
+  color: #00f0ff;
+  border: 2px solid #00f0ff;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-danger:hover {
+  background: rgba(0,240,255,0.06);
+  border-color: #00f0ff;
+  color: #e6fbff;
+  transform: translateY(-2px);
+}
+
+/* ===== TARJETAS ===== */
+.card {
+  background: linear-gradient(135deg, #1a1a1a, #2a2a2a) !important;
+  border: 2px solid #333 !important;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.card:hover {
+  border-color: #00cfe8 !important;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 28px rgba(0,207,232,0.06);
+}
+
+.card-title {
+  font-weight: 700;
+  color: #00f0ff;
+}
+
+.card-text {
+  color: #b0b0b0;
+}
+
+.border-danger {
+  border-color: #00cfe8 !important;
+}
+
+/* ===== JUMBOTRON ===== */
+.jumbotron {
+  background: linear-gradient(90deg, rgba(0,207,232,0.06), rgba(0,0,0,0.06)) !important;
+  border: 3px solid rgba(0,207,232,0.18) !important;
+  border-radius: 15px;
+  padding: 3rem 2rem !important;
+}
+
+.display-4 {
+  font-weight: 800;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+/* ===== GALERÍA ===== */
+.hover-zoom {
+  cursor: pointer;
+  transition: all 0.4s ease;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.hover-zoom:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0,207,232,0.12);
+}
+
+.hover-zoom:hover img {
+  filter: brightness(1.1) contrast(1.1);
+}
+
+.overlay-text {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: linear-gradient(135deg, rgba(0,0,0,0.75), rgba(0,18,22,0.55));
+  color: #dff9ff;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* ===== CAROUSEL ===== */
+.carousel-item img {
+  height: 450px;
+  object-fit: cover;
+  filter: brightness(0.85);
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.8) !important;
+  border-radius: 10px;
+  padding: 15px !important;
+}
+
+/* ===== FORMULARIOS ===== */
+.form-control, .form-select {
+  background: #2a2a2a !important;
+  color: #e0e0e0 !important;
+  border: 2px solid #444 !important;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  background: #062025 !important;
+  color: #e6fbff !important;
+  border-color: #00cfe8 !important;
+  box-shadow: 0 0 0 0.2rem rgba(0,207,232,0.14);
+}
+
+.form-label {
+  color: #e0e0e0;
+  font-weight: 600;
+}
+
+/* ===== ALERTAS ===== */
+.alert-success {
+  background: rgba(0,240,255,0.06) !important;
+  border: 2px solid rgba(0,207,232,0.18) !important;
+  color: #00a3b2;
+}
+
+.alert-danger {
+  background: rgba(255,80,80,0.04) !important;
+  border: 2px solid rgba(255,80,80,0.12) !important;
+  color: #ff9a9a;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: linear-gradient(90deg, #071217 0%, #081a20 100%);
+  border-top: 3px solid #00cfe8;
+  margin-top: auto;
+}
+
+footer a {
+  color: #00f0ff;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+footer a:hover {
+  color: #66f0ff;
+  text-shadow: 0 0 10px rgba(0,207,232,0.6);
+}
+
+/* ===== SECCIONES ===== */
+section h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+  margin-bottom: 2rem;
+}
+
+/* ===== UTILIDADES ===== */
+.hover-lift {
+  transition: all 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-10px);
+  border-color: #00cfe8 !important;
+}
+
+.text-danger {
+  color: #00f0ff !important;
+}
+
+.text-muted {
+  color: #888 !important;
+}
+
+.bg-dark {
+  background: #1a1a1a !important;
+}
+
+.bg-opacity-75 {
+  opacity: 0.75;
+}
+
+.rounded-lg {
+  border-radius: 12px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 300px;
+  }
+
+  .display-4 {
+    font-size: 2rem;
+  }
+
+  section h2 {
+    font-size: 1.8rem;
+  }
+
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+
+  .jumbotron {
+    padding: 2rem 1rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-item img {
+    height: 200px;
+  }
+
+  .display-4 {
+    font-size: 1.5rem;
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+  }
+
+  .btn-lg {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* ===== ICONOS SOCIALES PERSONALIZADOS ===== */
+.social-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 92px;
+  height: 64px;
+  border-radius: 12px;
+  color: #fff !important;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.social-brand i { color: #fff !important; }
+.social-brand.whatsapp { background: linear-gradient(135deg,#25D366,#1EBE57); }
+.social-brand.facebook { background: linear-gradient(135deg,#1877F2,#155FC6); }
+.social-brand.tiktok { background: linear-gradient(135deg,#000,#001119), linear-gradient(135deg,#00cfe8,#006b7a); }
+.social-brand:hover { transform: translateY(-6px); box-shadow: 0 14px 32px rgba(0,0,0,0.45); }
+
+/* ICONOS CIRCULARES NEGROS CON LOGO BLANCO */
+.social-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #000;
+  color: #fff !important;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.45);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+  border: 2px solid rgba(255,255,255,0.04);
+}
+.social-circle i { color: #fff !important; font-size: 1.4rem; }
+.social-circle:hover { transform: translateY(-6px); box-shadow: 0 18px 36px rgba(0,0,0,0.55); }
+
+/* Estilos para placeholder de video TikTok */
+.tiktok-placeholder {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+.tiktok-placeholder > div { width: 100%; height: 100%; }
+
+/* Tarjeta con info de la red social junto al video */
+.social-card {
+  background: linear-gradient(180deg, rgba(0,15,18,0.6), rgba(0,25,30,0.4));
+  border: 1px solid rgba(0,207,232,0.12);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.social-avatar {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid rgba(0,240,255,0.12);
+  box-shadow: 0 8px 24px rgba(0,207,232,0.08);
+}
+.social-name { color: #e6fbff; }
+.social-card .btn-outline-danger { padding: 8px 12px; }
+
